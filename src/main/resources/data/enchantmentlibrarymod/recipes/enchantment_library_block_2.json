@@ -1,0 +1,29 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "GEG",
+        "BSB",
+        "GAG"
+    ],
+    "key": {
+        "G": {
+            "item": "minecraft:gold_ingot"
+        },
+        "S": {
+            "item": "minecraft:gilded_blackstone"
+        },
+        "B": {
+            "item": "minecraft:bookshelf"
+        },
+        "E": {
+            "item": "minecraft:enchanting_table"
+        },
+        "A": {
+            "item": "minecraft:anvil"
+        }
+    },
+    "result": {
+        "item": "enchantmentlibrarymod:enchantment_library_block",
+        "count": 1
+    }
+}

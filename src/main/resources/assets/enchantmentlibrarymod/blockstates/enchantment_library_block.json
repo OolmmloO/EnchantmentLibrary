@@ -1,0 +1,19 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "enchantmentlibrarymod:block/enchantment_library_block"
+        },
+        "facing=east": {
+            "model": "enchantmentlibrarymod:block/enchantment_library_block",
+            "y": 90
+        },
+        "facing=south": {
+            "model": "enchantmentlibrarymod:block/enchantment_library_block",
+            "y": 180
+        },
+        "facing=west": {
+            "model": "enchantmentlibrarymod:block/enchantment_library_block",
+            "y": 270
+        }
+    }
+}

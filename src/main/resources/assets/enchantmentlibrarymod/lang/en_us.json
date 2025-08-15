@@ -1,0 +1,28 @@
+{
+    "block.enchantmentlibrarymod.enchantment_library_block": "Enchantment Library",
+    "block.enchantmentlibrarymod.enchantment_library_block.description": "A library that stores enchantments",
+
+    "screen.enchantmentlibrarymod.enchantment_library_screen.title": "Enchantment Library",
+
+    "tooltip.enchantmentlibrarymod.contain_enchantments": "§5Contains enchantments",
+
+    "tooltip.enchantmentlibrarymod.enchantment_info_max_level": "Max Level: %s (%s)",
+    "tooltip.enchantmentlibrarymod.enchantment_info_stored_count": "Stored count: %s",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_0": "§8Interact to modify the output enchanted book:",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_1": "§8Left-click: Add 1 level",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_2": "§8Shift-left-click: Add highest available level",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_3": "§8Right-click: Remove 1 level",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_4": "§8Shift-right-click: Remove the full enchantment",
+
+    "tooltip.enchantmentlibrarymod.invalid_book": "Invalid Enchantment Book:",
+    "tooltip.enchantmentlibrarymod.invalid_book.curse": "Cursed (%s)",
+    "tooltip.enchantmentlibrarymod.invalid_book.exceed_level": "Exceeds max level (%s)",
+    "tooltip.enchantmentlibrarymod.invalid_book.storage": "Not enough storage (%s)",
+
+    "enchantmentlibrarymod.config.input_allow_curse": "Whether the library accepts enchanted books with curse enchantments",
+    "enchantmentlibrarymod.config.input_allow_exceed_level": "Whether the library accepts enchanted books with enchantments that pass their max level",
+    "enchantmentlibrarymod.config.output_incompatible_enchantments": "Whether the library allows adding incompatible enchantment to the output book",
+    "enchantmentlibrarymod.config.library_enchant_power": "The enchant power of the library. Vanilla bookshelf gives 1 enchant power per bookshelf.",
+    "enchantmentlibrarymod.config.debug_logging": "Whether to enable debug logging. Don't enable this unless you know what you're doing!"
+
+}

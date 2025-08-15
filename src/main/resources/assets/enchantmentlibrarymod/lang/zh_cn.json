@@ -1,0 +1,27 @@
+{
+    "block.enchantmentlibrarymod.enchantment_library_block": "附魔图书馆",
+    "block.enchantmentlibrarymod.enchantment_library_block.description": "一个可以存储附魔的图书馆",
+
+    "screen.enchantmentlibrarymod.enchantment_library_screen.title": "附魔图书馆",
+
+    "tooltip.enchantmentlibrarymod.contain_enchantments": "§5包含附魔",
+
+    "tooltip.enchantmentlibrarymod.enchantment_info_max_level": "最大等级: %s（%s）",
+    "tooltip.enchantmentlibrarymod.enchantment_info_stored_count": "儲存數量: %s",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_0": "§8修改輸出的附魔書:",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_1": "§8左键单击: 添加 1 级",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_2": "§8Shift-左键单击: 添加拥有的最高等级",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_3": "§8右键单击: 移除 1 级",
+    "tooltip.enchantmentlibrarymod.enchantment_info_hint_4": "§8Shift-右键单击: 移除附魔",
+
+    "tooltip.enchantmentlibrarymod.invalid_book": "无效附魔书:",
+    "tooltip.enchantmentlibrarymod.invalid_book.curse": "被诅咒（%s）",
+    "tooltip.enchantmentlibrarymod.invalid_book.exceed_level": "超过最大等级（%s）",
+    "tooltip.enchantmentlibrarymod.invalid_book.storage": "存储空间不足（%s）",
+
+    "enchantmentlibrarymod.config.input_allow_curse": "附魔图书馆是否接受带有诅咒附魔的附魔书",
+    "enchantmentlibrarymod.config.input_allow_exceed_level": "附魔图书馆是否接受附魔等级超过其最高等级的附魔书",
+    "enchantmentlibrarymod.config.output_incompatible_enchantments": "附魔图书馆是否允许在输出附魔书中添加不兼容的附魔",
+    "enchantmentlibrarymod.config.library_enchant_power": "附魔图书馆的附魔强度（每个原版书架赋予1点附魔强度）",
+    "enchantmentlibrarymod.config.debug_logging": "是否启用调试日志记录（如非必要，请勿启用此功能）"
+}
