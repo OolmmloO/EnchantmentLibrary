@@ -51,7 +51,7 @@ Tested on forge 43.3.5.
 ## Installation
 
 1. Download and install [Minecraft Forge](https://files.minecraftforge.net/) for your desired Minecraft version.
-2. Download the latest release of Enchantment Library Mod from the [releases page]().
+2. Download the latest release of Enchantment Library Mod from the [releases page](https://github.com/OolmmloO/EnchantmentLibrary/releases/latest).
 3. Place the mod `.jar` file into your `mods` folder.
 4. Launch Minecraft with Forge.
 
